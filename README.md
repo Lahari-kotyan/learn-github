@@ -1,4 +1,4 @@
-# Learn GitHub 🚀
+# Learn GitHub 
 
 A beginner-friendly repository created to learn and practice Git and GitHub concepts through hands-on examples and exercises.
 
@@ -91,32 +91,4 @@ Move into the project folder:
 cd learn-github
 ```
 
----
 
-## 📈 Learning Progress
-
-- ✅ Git Basics
-- ✅ GitHub Basics
-- ✅ Branching
-- ✅ Merging
-- ✅ Remote Repositories
-- 🔄 Advanced Git (In Progress)
-- 🔄 GitHub Collaboration (In Progress)
-
----
-
-## 🤝 Contributions
-
-This repository is primarily for learning and practice. Suggestions and improvements are always welcome.
-
----
-
-## 👩‍💻 Author
-
-**Lahari Kotian**
-
-AI & Machine Learning Engineering Student
-
----
-
-⭐ If you found this repository useful, consider giving it a star!
